@@ -4,13 +4,7 @@ A Python desktop project with a blue-and-white Tkinter frontend and a persistent
 SQLite backend. Version 3 adds date-filtered sales reports, validated CSV imports, archive restoration
 and editable order carts, alongside accounts, suppliers, purchases, sales and receipts.
 
-## Team
 
-| Name | Registration number |
-|---|---|
-| Aditya Malik | RA2511003012354 |
-| Shashank Singh Solanki | RA2511003012371 |
-| Ankur Bikram Thapa | RA2511003012373 |
 
 ## Start on your Mac
 
